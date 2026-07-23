@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<title>AmsterdamBliss.com — Coming Soon</title>
+<meta name="description" content="AmsterdamBliss is coming soon. Curating Amsterdam’s most beautiful experiences.">
+<meta name="theme-color" content="#f7f0e3">
+<meta name="color-scheme" content="light">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://amsterdambliss.com/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AmsterdamBliss">
+<meta property="og:title" content="AmsterdamBliss.com — Coming Soon">
+<meta property="og:description" content="Curating Amsterdam’s most beautiful experiences.">
+<meta property="og:url" content="https://amsterdambliss.com/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+
+<!-- Inline mark, so the tab never costs a request or returns a 404. -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20fill='%23F7F0E3'/%3E%3Ctext%20x='16'%20y='23.5'%20text-anchor='middle'%20font-family='Georgia,serif'%20font-size='20'%20fill='%231B2A33'%3EA%3C/text%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&amp;family=Jost:wght@300&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+
+<!--
+  Flags JS support before first paint (so the reveal never flashes unstyled)
+  and guarantees the type appears even if script.js fails to load.
+-->
+<script>
+(function (d) {
+  var e = d.documentElement;
+  e.className += " js";
+  setTimeout(function () { e.classList.add("is-ready"); }, 2200);
+})(document);
+</script>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"AmsterdamBliss","url":"https://amsterdambliss.com/","description":"Curating Amsterdam’s most beautiful experiences."}
+</script>
+</head>
+
+<body>
+
+<!-- The canal, drawn entirely in CSS and inline SVG: no photograph to download. -->
+<div class="scene" aria-hidden="true">
+  <div class="scene__sky"></div>
+  <div class="scene__bloom"></div>
+  <div class="scene__ridge"></div>
+  <div class="scene__facades"></div>
+  <div class="scene__mirror"></div>
+  <div class="scene__sheen"></div>
+  <div class="scene__ripples"></div>
+  <div class="scene__haze"></div>
+  <canvas class="scene__motes" id="motes" width="2" height="2"></canvas>
+  <div class="scene__vignette"></div>
+</div>
+
+<div class="veil" aria-hidden="true"></div>
+
+<main class="stage">
+  <h1 class="wordmark reveal reveal--1"><span
+    class="wordmark__lead">Amsterdam</span>bliss<span
+    class="wordmark__tld">.com</span></h1>
+
+  <p class="eyebrow reveal reveal--2">Coming Soon</p>
+
+  <p class="tagline reveal reveal--3">Curating Amsterdam’s most beautiful experiences.</p>
+</main>
+
+<div class="grain" aria-hidden="true"></div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
